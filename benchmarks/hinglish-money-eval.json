@@ -1,0 +1,65 @@
+{
+  "total_utterances": 100,
+  "ungated_silent_errors": 71,
+  "zaro_silent_errors": 0,
+  "held_as_draft_count": 45,
+  "held_as_draft_rate_pct": 45,
+  "confusion_matrix": {
+    "verified_correct": 55,
+    "verified_wrong": 0,
+    "held_correct": 45,
+    "false_holds": 0
+  },
+  "false_hold_rate_pct": 0,
+  "unchecked_cases": 45,
+  "by_category": {
+    "clean_sale": {
+      "total": 30,
+      "ungated_errors": 26,
+      "zaro_errors": 0,
+      "held_as_draft": 0
+    },
+    "clean_payment": {
+      "total": 10,
+      "ungated_errors": 0,
+      "zaro_errors": 0,
+      "held_as_draft": 0
+    },
+    "self_correction": {
+      "total": 15,
+      "ungated_errors": 15,
+      "zaro_errors": 0,
+      "held_as_draft": 0
+    },
+    "name_collision": {
+      "total": 15,
+      "ungated_errors": 1,
+      "zaro_errors": 0,
+      "held_as_draft": 15
+    },
+    "per_unit_rate": {
+      "total": 10,
+      "ungated_errors": 10,
+      "zaro_errors": 0,
+      "held_as_draft": 10
+    },
+    "missing_or_unclear": {
+      "total": 10,
+      "ungated_errors": 9,
+      "zaro_errors": 0,
+      "held_as_draft": 10
+    },
+    "multi_customer": {
+      "total": 5,
+      "ungated_errors": 5,
+      "zaro_errors": 0,
+      "held_as_draft": 5
+    },
+    "overdue_or_limit": {
+      "total": 5,
+      "ungated_errors": 5,
+      "zaro_errors": 0,
+      "held_as_draft": 5
+    }
+  }
+}

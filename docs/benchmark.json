@@ -1,0 +1,172 @@
+{
+  "n": 146,
+  "rows": [
+    {
+      "cat": "clean",
+      "n": 48,
+      "zaro": {
+        "correct": 48,
+        "held": 0,
+        "silent_wrong": 0
+      },
+      "baseline": {
+        "correct": 45,
+        "held": 3,
+        "silent_wrong": 0
+      }
+    },
+    {
+      "cat": "devanagari",
+      "n": 4,
+      "zaro": {
+        "correct": 4,
+        "held": 0,
+        "silent_wrong": 0
+      },
+      "baseline": {
+        "correct": 4,
+        "held": 0,
+        "silent_wrong": 0
+      }
+    },
+    {
+      "cat": "correction",
+      "n": 20,
+      "zaro": {
+        "correct": 20,
+        "held": 0,
+        "silent_wrong": 0
+      },
+      "baseline": {
+        "correct": 20,
+        "held": 0,
+        "silent_wrong": 0
+      }
+    },
+    {
+      "cat": "payment",
+      "n": 12,
+      "zaro": {
+        "correct": 7,
+        "held": 5,
+        "silent_wrong": 0
+      },
+      "baseline": {
+        "correct": 12,
+        "held": 0,
+        "silent_wrong": 0
+      }
+    },
+    {
+      "cat": "ambiguous_name",
+      "n": 8,
+      "zaro": {
+        "correct": 0,
+        "held": 8,
+        "silent_wrong": 0
+      },
+      "baseline": {
+        "correct": 0,
+        "held": 8,
+        "silent_wrong": 0
+      }
+    },
+    {
+      "cat": "near_name",
+      "n": 16,
+      "zaro": {
+        "correct": 0,
+        "held": 16,
+        "silent_wrong": 0
+      },
+      "baseline": {
+        "correct": 0,
+        "held": 6,
+        "silent_wrong": 10
+      }
+    },
+    {
+      "cat": "multi_customer",
+      "n": 8,
+      "zaro": {
+        "correct": 0,
+        "held": 8,
+        "silent_wrong": 0
+      },
+      "baseline": {
+        "correct": 0,
+        "held": 8,
+        "silent_wrong": 0
+      }
+    },
+    {
+      "cat": "per_unit_price",
+      "n": 8,
+      "zaro": {
+        "correct": 0,
+        "held": 8,
+        "silent_wrong": 0
+      },
+      "baseline": {
+        "correct": 0,
+        "held": 1,
+        "silent_wrong": 7
+      }
+    },
+    {
+      "cat": "orphan_number",
+      "n": 8,
+      "zaro": {
+        "correct": 0,
+        "held": 8,
+        "silent_wrong": 0
+      },
+      "baseline": {
+        "correct": 0,
+        "held": 0,
+        "silent_wrong": 8
+      }
+    },
+    {
+      "cat": "missing_amount",
+      "n": 8,
+      "zaro": {
+        "correct": 0,
+        "held": 8,
+        "silent_wrong": 0
+      },
+      "baseline": {
+        "correct": 0,
+        "held": 0,
+        "silent_wrong": 8
+      }
+    },
+    {
+      "cat": "unknown_customer",
+      "n": 6,
+      "zaro": {
+        "correct": 0,
+        "held": 6,
+        "silent_wrong": 0
+      },
+      "baseline": {
+        "correct": 0,
+        "held": 6,
+        "silent_wrong": 0
+      }
+    }
+  ],
+  "totals": {
+    "zaro": {
+      "correct": 71,
+      "held": 75,
+      "silent_wrong": 0
+    },
+    "baseline": {
+      "correct": 81,
+      "held": 32,
+      "silent_wrong": 33
+    }
+  },
+  "silentExamples": []
+}
